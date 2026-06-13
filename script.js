@@ -9,7 +9,7 @@ menuIcon.onclick = () => {
 
 // EMAILJS INIT
 (function () {
-  emailjs.init("SZkfeDgRw8xRuAiU7");
+  emailjs.init("0L8D-ZVmt2G91BZf6");
 })();
 
 const form = document.getElementById("contact-form");
@@ -21,7 +21,7 @@ form.addEventListener("submit", function (e) {
   message.innerHTML = "Sending...";
   message.style.color = "white";
 
-  emailjs.sendForm("service_5zkxcxq", "template_hmm8pep", this).then(
+  emailjs.sendForm("service_4fdu4r8", "template_0xmqcpx", this).then(
     function () {
       message.innerHTML = "✅ Message sent successfully!";
       message.style.color = "lime";
